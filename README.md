@@ -4,6 +4,8 @@ M.Sc. Statistics at **LMU Munich**. I work on machine learning for medical imagi
 
 Looking for **machine learning / computer vision** roles in Munich.
 
+Portfolio: [sahibnoorsingh009.github.io/Portfolio](https://sahibnoorsingh009.github.io/Portfolio/)
+
 ## Selected work
 
 | Project | What it is |
